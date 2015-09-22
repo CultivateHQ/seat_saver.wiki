@@ -21,4 +21,4 @@ Each of the numbered headers should have an associated commit if you want to hav
 
 ## Steps
 
-[1. Creating a Phoenix project]()
+[1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
