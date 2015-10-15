@@ -1,24 +1,26 @@
-# Seat Saver
+# Putting an Elm in your Phoenixes
 
-This a demo app that uses [Phoenix](http://www.phoenixframework.org/) to serve data and [Elm](http://elm-lang.org) to display it in the browser. The following are the notes on how to repeat this yourself. There will be blog post out soon that goes into a bit more detail, so the instructions that follow are pretty bare bones.
+Alan gave [a talk at ElixirConf 2015](http://confreaks.tv/videos/elixirconf2015-phoenix-with-elm) on combining the [Phoenix web framework](http://www.phoenixframework.org/) with the [Elm programming language](http://elm-lang.org). This tutorial is the one referred to in that talk.
 
-Each of the numbered headers should have an associated commit if you want to have a look at the diffs.
+The tutorial walks through the creation of a very basic seat saving application, like one you'd use when booking a flight for example. The application will do just enough to demonstrate the mechanisms for getting the two technologies talking to each other.
 
-## Versions
+## Prerequisites
+
+You'll need to have the items below installed in order to follow along:
+
+* [Erlang, Elixir and Phoenix](http://www.phoenixframework.org/docs/installation)
+* [Elm](http://elm-lang.org/install)
+* [Postgres](http://www.postgresql.org/download/) (or see [the Ecto guide](http://www.phoenixframework.org/docs/ecto-models) if you want to try using something else)
+
+## Versions used in this tutorial
 
 * Erlang/OTP 18
 * Elixir 1.0.5
 * Phoenix 1.0.1
 * Elm 0.15.1
 
-
-## Prerequisites
-
-* You'll need to have Postgres installed and running (or see [the Ecto guide](http://www.phoenixframework.org/docs/ecto-models) if you want to try using something else)
-* You'll also need to have [Erlang, Elixir and Phoenix installed](http://www.phoenixframework.org/docs/installation)
-* Finally, you'll need to have [Elm installed](http://elm-lang.org/install)
-
-
 ## Steps
+
+Each of the steps below has an associated commit so that you can look at the diffs if you want to.
 
 [1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
