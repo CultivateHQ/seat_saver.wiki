@@ -15,8 +15,8 @@ You'll need to have the items below installed in order to follow along:
 ## Versions used in this tutorial
 
 * Erlang/OTP 18
-* Elixir 1.0.5
-* Phoenix 1.0.1
+* Elixir 1.1.1
+* Phoenix 1.0.3
 * Elm 0.15.1
 
 ## Steps
