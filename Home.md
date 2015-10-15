@@ -26,3 +26,5 @@ Each of the steps below has an associated commit so that you can look at the dif
 [1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
 
 [2. Adding Elm](2.-Adding-Elm)
+
+[3. Adding a simple View](3.-Adding-a-simple-View)
