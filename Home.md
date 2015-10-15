@@ -24,4 +24,5 @@ You'll need to have the items below installed in order to follow along:
 Each of the steps below has an associated commit so that you can look at the diffs if you want to.
 
 [1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
+
 [2. Adding Elm](2.-Adding-Elm)
