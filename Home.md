@@ -25,7 +25,7 @@ If you're brand new to Elm then I would suggest the [Pragmatic Studio Elm course
 
 ### TL;DR
 
-Each of the steps below has an associated commit so that you can just look at he diffs if you rather not read through each of the steps.
+Each of the steps below has an associated commit so that you can just look at the diffs if you rather not read through each of the steps.
 
 ### Feedback
 
