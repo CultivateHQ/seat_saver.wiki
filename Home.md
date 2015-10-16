@@ -4,13 +4,15 @@ Alan gave [a talk at ElixirConf 2015](http://confreaks.tv/videos/elixirconf2015-
 
 The tutorial walks through the creation of a very basic seat saving application, like one you'd use when booking a flight for example. The application will do just enough to demonstrate the mechanisms for getting the two technologies talking to each other.
 
-## Pre-requisites
+## Prerequisites
 
 You'll need to have the items below installed in order to follow along:
 
 * [Erlang, Elixir and Phoenix](http://www.phoenixframework.org/docs/installation)
 * [Elm](http://elm-lang.org/install)
 * [Postgres](http://www.postgresql.org/download/) (or see [the Ecto guide](http://www.phoenixframework.org/docs/ecto-models) if you want to try using something else)
+
+If you're brand new to Elm then I would suggest the [Pragmatic Studio Elm course](https://pragmaticstudio.com/elm) as a great way to get into the language. Also, the [Elm Architecture Tutorial](https://github.com/evancz/elm-architecture-tutorial) is a great way to see how idiomatic Elm applications are constructed. Be ware though that we might not be following this approach in its entirety below. ;)
 
 ## Versions used in this tutorial
 
@@ -19,17 +21,9 @@ You'll need to have the items below installed in order to follow along:
 * Phoenix 1.0.3
 * Elm 0.15.1
 
-## Tutorial
+## Steps
 
-### TL;DR
-
-Each of the steps below has an associated commit so that you can just look at the diffs if you rather not read through each of the steps.
-
-### Feedback
-
-Any feedback, questions, complaints, bribes etc. are appreciated (well the first two anyway). Please submit as [issues](https://github.com/CultivateHQ/seat_saver/issues).
-
-### Steps
+Each of the steps below has an associated commit so that you can look at the diffs if you want to.
 
 [1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
 
