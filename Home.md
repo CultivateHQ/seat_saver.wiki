@@ -32,3 +32,5 @@ Each of the steps below has an associated commit so that you can look at the dif
 [4. Adding a Model](4.-Adding-a-Model)
 
 [5. Type annotations](5.-Type-annotations)
+
+[6. Adding an Update](6.-Adding-an-Update)
