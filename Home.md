@@ -4,7 +4,7 @@ Alan gave [a talk at ElixirConf 2015](http://confreaks.tv/videos/elixirconf2015-
 
 The tutorial walks through the creation of a very basic seat saving application, like one you'd use when booking a flight for example. The application will do just enough to demonstrate the mechanisms for getting the two technologies talking to each other.
 
-## Prerequisites
+## Pre-requisites
 
 You'll need to have the items below installed in order to follow along:
 
@@ -21,9 +21,17 @@ If you're brand new to Elm then I would suggest the [Pragmatic Studio Elm course
 * Phoenix 1.0.3
 * Elm 0.15.1
 
-## Steps
+## Tutorial
 
-Each of the steps below has an associated commit so that you can look at the diffs if you want to.
+### TL;DR
+
+Each of the steps below has an associated commit so that you can just look at he diffs if you rather not read through each of the steps.
+
+### Feedback
+
+Any feedback, questions, complaints, bribes etc. are appreciated (well the first two anyway). Please submit as [issues](https://github.com/CultivateHQ/seat_saver/issues).
+
+### Steps
 
 [1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
 
