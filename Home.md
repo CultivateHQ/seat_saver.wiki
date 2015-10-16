@@ -19,9 +19,17 @@ You'll need to have the items below installed in order to follow along:
 * Phoenix 1.0.3
 * Elm 0.15.1
 
-## Steps
+## Tutorial
+
+### TL;DR
 
 Each of the steps below has an associated commit so that you can look at the diffs if you want to.
+
+### Feedback
+
+Any feedback, questions, complaints, bribes etc. are appreciated (well the first two anyway). Please submit as [issues](https://github.com/CultivateHQ/seat_saver/issues).
+
+### Steps
 
 [1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
 
