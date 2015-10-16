@@ -28,3 +28,5 @@ Each of the steps below has an associated commit so that you can look at the dif
 [2. Adding Elm](2.-Adding-Elm)
 
 [3. Adding a simple View](3.-Adding-a-simple-View)
+
+[4. Adding a Model](3.-Adding-a-Model)
