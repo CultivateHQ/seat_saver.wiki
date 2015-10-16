@@ -46,3 +46,11 @@ Any feedback, questions, complaints, bribes etc. are appreciated (well the first
 [5. Type annotations](5.-Type-annotations)
 
 [6. Adding an Update](6.-Adding-an-Update)
+
+## Road Map
+
+* Explain Elm Signals
+* Upgrade to full StartApp
+* Getting data from Phoenix over an HTTP data API
+* Getting data from Phoenix using Channels
+* Interacting via Channels
