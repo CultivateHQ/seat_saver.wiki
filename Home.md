@@ -27,6 +27,17 @@ e.g.
 * (Mix) The database for SeatSaver.Repo couldn't be created, reason given: psql: FATAL:  role "postgres" does not exist
 * (Mix) The database for SeatSaver.Repo couldn't be created, reason given: psql: FATAL:  role "postgres" is not permitted to log in
 
+##### 'permission denied' when attempting to install elm core packages on El Capitan (submitted by @yeongsheng-tan)
+
+@yeongsheng-tan was getting a 'permission denied' issue when attempting to install elm core packages in [embedding elm into phoenix steps](https://github.com/CultivateHQ/seat_saver/wiki/2.-Adding-Elm#embedding-elm-into-phoenix)
+```shell
+elm package install -y
+elm-package: /usr/bin/git: fileAccess: permission denied (Operation not permitted)
+```
+Solution is provided [here](https://github.com/elm-lang/elm-package/issues/109)
+
+* Updated OSX El-Capitan [Elm installer required](http://install.elm-lang.org/Elm-Platform-0.15.1-el-capitan.pkg)
+
 ## Versions used in this tutorial
 
 * Erlang/OTP 18
