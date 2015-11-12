@@ -1,20 +1,42 @@
-# Putting an Elm in your Phoenixes
+# Phoenix with Elm
 
-Alan gave [a talk at ElixirConf 2015](http://confreaks.tv/videos/elixirconf2015-phoenix-with-elm) on combining the [Phoenix web framework](http://www.phoenixframework.org/) with the [Elm programming language](http://elm-lang.org). This is the tutorial that is referred to in that talk.
+Thank you to everyone who has read this wiki and responded with issues and feedback. It is very much appreciated. However I decided that it would be best now to make this into a proper series of blog posts on the Cultivate website. It was growing arms and legs! I've linked to each of the posts below for completeness. All of the steps covered so far in the wiki have now been turned into blog posts and released. A further three are in the pipeline and I hope to release them very soon.
 
-The tutorial walks through the creation of a very basic seat saving application, like one you'd use when booking a flight for example. The application will do just enough to demonstrate the mechanisms for getting the two technologies talking to each other.
+Thank you for your patience. :)
 
-## Pre-requisites
 
-You'll need to have the items below installed in order to follow along:
+## Tutorials
 
-* [Erlang, Elixir and Phoenix](http://www.phoenixframework.org/docs/installation)
-* [Elm](http://elm-lang.org/install)
-* [Postgres](http://www.postgresql.org/download/) (or see [the Ecto guide](http://www.phoenixframework.org/docs/ecto-models) if you want to try using something else)
+Each of the steps below has an associated commit so that you can just look at the diffs if you rather not read through each of the steps.
 
-If you're brand new to Phoenix then I would suggest going through the [Guides on the Phoenix site](http://www.phoenixframework.org/docs/overview). That said, we will likely cover everything that you need to know as you need to know it here. There is also a [book](https://pragprog.com/book/phoenix/programming-phoenix) in beta on The Pragmatic Bookshelf.
+See below for gotchas.
 
-If you're brand new to Elm then I would suggest the [Pragmatic Studio Elm course](https://pragmaticstudio.com/elm) as a great way to get into the language. Also, the [Elm Architecture Tutorial](https://github.com/evancz/elm-architecture-tutorial) is a great way to see how idiomatic Elm applications are constructed.
+[1. Creating a Phoenix project](http://www.cultivatehq.com/posts/phoenix-elm-1)
+
+[2. Getting Phoenix and Elm to play together](http://www.cultivatehq.com/posts/phoenix-elm-2)
+
+[3. Adding a simple View](http://www.cultivatehq.com/posts/phoenix-elm-3)
+
+[4. Adding a Model and enhancing the View](http://www.cultivatehq.com/posts/phoenix-elm-4)
+
+[5. Type annotations](http://www.cultivatehq.com/posts/phoenix-elm-5)
+
+[6. Adding an Update](http://www.cultivatehq.com/posts/phoenix-elm-6)
+
+
+## Upcoming ...
+
+The following parts have been written and are going through the review process. Expect them imminently!
+
+* Explain Elm Signals
+* Upgrade to full StartApp
+* Getting data from Phoenix over an HTTP data API
+
+The following parts have yet to be written but they're hopefully not too far away.
+
+* Getting data from Phoenix using Channels
+* Interacting via Channels
+
 
 ### Gotchas
 
@@ -38,41 +60,7 @@ Solution is provided [here](https://github.com/elm-lang/elm-package/issues/109)
 
 * Updated OSX El-Capitan [Elm installer required](http://install.elm-lang.org/Elm-Platform-0.15.1-el-capitan.pkg)
 
-## Versions used in this tutorial
 
-* Erlang/OTP 18
-* Elixir 1.1.1
-* Phoenix 1.0.3
-* Elm 0.15.1
-
-## Tutorial
-
-### TL;DR
-
-Each of the steps below has an associated commit so that you can just look at the diffs if you rather not read through each of the steps.
-
-### Feedback
+## Feedback
 
 Any feedback, questions, complaints, bribes etc. are appreciated (well the first two anyway). Please submit as [issues](https://github.com/CultivateHQ/seat_saver/issues).
-
-### Steps
-
-[1. Creating a Phoenix project](1.-Creating-a-Phoenix-project)
-
-[2. Adding Elm](2.-Adding-Elm)
-
-[3. Adding a simple View](3.-Adding-a-simple-View)
-
-[4. Adding a Model](4.-Adding-a-Model)
-
-[5. Type annotations](5.-Type-annotations)
-
-[6. Adding an Update](6.-Adding-an-Update)
-
-## Road Map
-
-* Explain Elm Signals
-* Upgrade to full StartApp
-* Getting data from Phoenix over an HTTP data API
-* Getting data from Phoenix using Channels
-* Interacting via Channels
