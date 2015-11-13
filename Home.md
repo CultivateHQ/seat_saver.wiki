@@ -1,6 +1,6 @@
 # Phoenix with Elm
 
-Thank you to everyone who has read this wiki and responded with issues and feedback. It is very much appreciated. However I decided that it would be best now to make this into a proper series of blog posts on the Cultivate website. It was growing arms and legs! I've linked to each of the posts below for completeness. All of the steps covered so far in the wiki have now been turned into blog posts and released. A further three are in the pipeline and I hope to release them very soon.
+Thank you to everyone who has read this wiki and responded with issues and feedback. It is very much appreciated. However I decided that it would be best now to make this into a proper series of blog posts on the Cultivate website. It was growing arms and legs! I've linked to each of the posts below for completeness.
 
 Thank you for your patience. :)
 
@@ -23,13 +23,15 @@ See below for gotchas.
 
 [6. Adding an Update](http://www.cultivatehq.com/posts/phoenix-elm-6)
 
+[7. Signals](http://www.cultivatehq.com/posts/phoenix-elm-7)
+
+[8. Introducing Effects](http://www.cultivatehq.com/posts/phoenix-elm-8)
+
 
 ## Upcoming ...
 
 The following parts have been written and are going through the review process. Expect them imminently!
 
-* Explain Elm Signals
-* Upgrade to full StartApp
 * Getting data from Phoenix over an HTTP data API
 
 The following parts have yet to be written but they're hopefully not too far away.
