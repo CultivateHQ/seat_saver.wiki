@@ -27,12 +27,12 @@ See below for gotchas.
 
 [8. Introducing Effects](http://www.cultivatehq.com/posts/phoenix-elm-8)
 
+[9. Creating a data API in Phoenix and then consuming in Elm over HTTP.](http://www.cultivatehq.com/posts/phoenix-elm-9)
+
+[10. Upgrading to Elm 0.16.0](http://www.cultivatehq.com/posts/phoenix-elm-10)
+
 
 ## Upcoming ...
-
-The following parts have been written and are going through the review process. Expect them imminently!
-
-* Getting data from Phoenix over an HTTP data API
 
 The following parts have yet to be written but they're hopefully not too far away.
 
@@ -44,7 +44,7 @@ The following parts have yet to be written but they're hopefully not too far awa
 
 ##### Help! My Elm file won't stop compiling! (Hat tip to @scrogson)
 
-If you put your *elm* folder in the *web/static* folder it can cause a cascade compile when you run the Phoenix server (i.e. the first compile will trigger another compile, which will trigger another compile etc.). This is because the *web/static* folder is watched by Brunch by default (although you can change this if you want to). Sticking to using the *web* folder (i.e. *web/elm*) as we do in the tutorial for an easy life. :)
+If you put your *elm* folder in the *web/static* folder it can cause a cascade compile when you run the Phoenix server (i.e. the first compile will trigger another compile, which will trigger another compile etc.). This is because the *web/static* folder is watched by Brunch by default (although you can change this if you want to). Sticking to using the *web* folder (i.e. *web/elm*) as we do in the tutorial for an easy life. See [part 2](http://www.cultivatehq.com/posts/phoenix-elm-2) for more info.
 
 ##### OSX El-Captian Phoenix 0.17 upgrade to 1.0.3 Postgres-ecto-create issue (submitted by @yeongsheng-tan)
 Thought this might be useful for people following the tutorial attempting to get Phoenix 1.0.3 Postgresql 9.x up and running on OSX El-Captian hitting postgres-ecto-create permission related warnings/errors when upgrading from an existing Phoenix 0.17 install.
